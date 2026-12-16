@@ -1,0 +1,51 @@
+:root {
+    /* Колірна палітра */
+    --color-bg: #FAF3E7;
+    --color-text: #24211E;
+    --color-accent: #856039;
+    --color-muted: #6F6860;
+    --color-white: #FFFFFF;
+    --color-border: #E5D8C8;
+    --color-accent-hover: #6B4B2C;
+    /* Гарнітури шрифтів */
+    --font-title: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
+    /* Шкала кеглів */
+    --font-size-h1: 48px;
+    --font-size-h2: 32px;
+    --font-size-h3: 24px;
+    --font-size-large: 18px;
+    --font-size-base: 16px;
+    --font-size-small: 13px;
+    /* Розміри */
+    --container-width: 1200px;
+    --hero-text-width: 560px;
+    --border-radius: 24px;
+    /* Переходи та анімації */
+    --transition-duration: 0.25s;
+    --animation-duration: 0.8s;
+    --animation-delay: 0.2s;
+    --animation-offset: 24px;
+    --letter-spacing-eyebrow: 2px;
+    /* Перевизначення змінних Bootstrap */
+    --bs-body-bg: var(--color-bg);
+    --bs-body-color: var(--color-text);
+    --bs-body-font-family: var(--font-body);
+    --bs-body-font-size: var(--font-size-base);
+    --bs-body-line-height: 1.6;
+    --bs-primary: var(--color-accent);
+    --bs-primary-rgb: 133, 96, 57;
+    --bs-dark: var(--color-text);
+    --bs-dark-rgb: 36, 33, 30;
+    --bs-light: var(--color-white);
+    --bs-light-rgb: 255, 255, 255;
+    --bs-secondary-color: var(--color-muted);
+    --bs-border-color: var(--color-border);
+    --bs-link-color: var(--color-accent);
+    --bs-link-color-rgb: 133, 96, 57;
+    --bs-link-hover-color: var(--color-accent-hover);
+    --bs-link-hover-color-rgb: 107, 75, 44;
+    --bs-border-radius: var(--border-radius);
+    --bs-border-radius-lg: var(--border-radius);
+    --bs-focus-ring-color: rgba(133, 96, 57, 0.25);
+}

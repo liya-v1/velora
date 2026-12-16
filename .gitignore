@@ -1,0 +1,10 @@
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.zip
+*.rar
+.env
+.env.*
+node_modules/

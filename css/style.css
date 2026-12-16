@@ -1,0 +1,239 @@
+/* Загальний контейнер */
+
+.container {
+    max-width: var(--container-width);
+}
+
+/* Заголовки */
+
+h1, h2, h3 {
+    font-family: var(--font-title);
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+    font-weight: 600;
+}
+
+/* Навігаційна панель */
+
+.site-header .navbar {
+    background-color: var(--color-white) !important;
+    border-bottom: 1px solid var(--color-border);
+    --bs-navbar-color: var(--color-text);
+    --bs-navbar-hover-color: var(--color-accent);
+    --bs-navbar-brand-color: var(--color-text);
+    --bs-navbar-brand-hover-color: var(--color-accent);
+    --bs-navbar-toggler-border-color: var(--color-border);
+}
+
+.navbar-brand {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: color var(--transition-duration) ease-out;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23856039' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-toggler {
+    border: 1px solid var(--color-accent);
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+/* Головний банер */
+
+.hero {
+    background-color: var(--color-white) !important;
+    border: 1px solid var(--color-border);
+}
+
+.hero-eyebrow {
+    font-size: var(--font-size-small);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: var(--letter-spacing-eyebrow);
+}
+
+.hero-title {
+    font-size: clamp(36px, 5vw, var(--font-size-h1));
+    line-height: 1.2;
+}
+
+.hero-description {
+    max-width: var(--hero-text-width);
+    margin-inline: auto;
+    color: var(--color-muted);
+    font-size: var(--font-size-large);
+}
+
+/* Кнопки Bootstrap */
+
+.btn-primary {
+    --bs-btn-color: var(--color-white);
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-border-color: var(--color-accent);
+    --bs-btn-hover-color: var(--color-white);
+    --bs-btn-hover-bg: var(--color-accent-hover);
+    --bs-btn-hover-border-color: var(--color-accent-hover);
+    --bs-btn-active-color: var(--color-white);
+    --bs-btn-active-bg: var(--color-accent-hover);
+    --bs-btn-active-border-color: var(--color-accent-hover);
+    --bs-btn-focus-shadow-rgb: 133, 96, 57;
+    --bs-btn-border-radius: var(--border-radius);
+    font-weight: 500;
+}
+
+/* Картки товарів */
+
+.product-card {
+    --bs-card-bg: var(--color-white);
+    --bs-card-border-color: var(--color-border);
+    --bs-card-border-radius: var(--border-radius);
+}
+
+    .product-card img {
+        height: 250px;
+        object-fit: contain;
+    }
+
+    .product-card .card-title {
+        font-family: var(--font-title);
+        font-size: var(--font-size-h3);
+        font-weight: 600;
+    }
+
+.product-price {
+    color: var(--color-accent) !important;
+}
+
+/* Таблиця доставки */
+
+.delivery-table {
+    --bs-table-bg: var(--color-white);
+    --bs-table-color: var(--color-text);
+    --bs-table-border-color: var(--color-border);
+    --bs-table-striped-bg: var(--color-bg);
+    --bs-table-striped-color: var(--color-text);
+}
+
+    .delivery-table .table-dark {
+        --bs-table-bg: var(--color-accent);
+        --bs-table-color: var(--color-white);
+        --bs-table-border-color: var(--color-border);
+    }
+
+    .delivery-table th,
+    .delivery-table td {
+        overflow-wrap: anywhere;
+    }
+
+/* Форма замовлення */
+
+.order-form {
+    background-color: var(--color-white) !important;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.form-control,
+.form-select {
+    background-color: var(--color-bg);
+    border-color: var(--color-border);
+    border-radius: 8px;
+}
+
+    .form-control:focus,
+    .form-select:focus,
+    .form-check-input:focus {
+        border-color: var(--color-accent);
+        box-shadow: 0 0 0 0.25rem var(--bs-focus-ring-color);
+    }
+
+.form-check-input:checked {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+/* Підвал сайту */
+
+.site-footer {
+    background-color: var(--color-text) !important;
+    color: var(--color-bg) !important;
+}
+
+.footer-logo {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2) !important;
+}
+
+.footer-column h3 {
+    font-size: var(--font-size-h3);
+}
+
+.footer-column p {
+    font-size: var(--font-size-small);
+    overflow-wrap: anywhere;
+}
+
+/* Стан фокуса */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+/* Анімація появи елементів банера */
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(var(--animation-offset));
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-eyebrow {
+    animation: fade-up var(--animation-duration) ease-out backwards;
+}
+
+.hero-title {
+    animation: fade-up var(--animation-duration) ease-out var(--animation-delay) backwards;
+}
+
+.hero-description {
+    animation: fade-up var(--animation-duration) ease-out calc(var(--animation-delay) * 2) backwards;
+}
+
+.hero-button {
+    animation: fade-up var(--animation-duration) ease-out calc(var(--animation-delay) * 3) backwards;
+}
+
+/* Врахування налаштувань користувача */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-eyebrow,
+    .hero-title,
+    .hero-description,
+    .hero-button {
+        animation: none;
+    }
+
+    .nav-link {
+        transition: none;
+    }
+}
