@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <!-- Ващук Л. М., 24.11.2026 -->
 <html lang="uk">
@@ -17,7 +18,6 @@
     <meta property="og:site_name" content="VELORA">
     <meta property="og:title" content="VELORA — інтернет-магазин парфумерії">
     <meta property="og:description" content="Відкрийте колекцію вишуканих ароматів, перегляньте каталог, ціни та умови доставки.">
-
     <meta property="og:url" content="https://liya-v1.github.io/velora/">
     <meta property="og:image" content="https://liya-v1.github.io/velora/images/og-image.png">
     <meta property="og:image:width" content="1200">
@@ -34,9 +34,12 @@
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/style.css">
-
 </head>
 <body>
+
+    <a href="#main-content" class="visually-hidden-focusable">
+        Перейти до основного вмісту
+    </a>
 
     <header class="site-header">
         <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
@@ -69,7 +72,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="#cart">Кошик</a>
+                            <a class="nav-link" href="#contacts">Контакти</a>
                         </li>
 
                     </ul>
@@ -79,7 +82,7 @@
         </nav>
     </header>
 
-    <main class="site-main container">
+    <main class="site-main container" id="main-content" tabindex="-1">
 
         <section class="hero bg-light rounded-3 text-center p-4 p-md-5 my-4"
                  id="hero">
@@ -132,9 +135,9 @@
                                 4 250 грн
                             </p>
 
-                            <button type="button" class="btn btn-primary w-100">
-                                До кошика
-                            </button>
+                            <a href="#order" class="btn btn-primary w-100">
+                                Замовити
+                            </a>
 
                         </div>
 
@@ -165,9 +168,9 @@
                                 8 900 грн
                             </p>
 
-                            <button type="button" class="btn btn-primary w-100">
-                                До кошика
-                            </button>
+                            <a href="#order" class="btn btn-primary w-100">
+                                Замовити
+                            </a>
 
                         </div>
 
@@ -198,9 +201,9 @@
                                 12 500 грн
                             </p>
 
-                            <button type="button" class="btn btn-primary w-100">
-                                До кошика
-                            </button>
+                            <a href="#order" class="btn btn-primary w-100">
+                                Замовити
+                            </a>
 
                         </div>
 
@@ -396,7 +399,7 @@
 
     </main>
 
-    <footer class="site-footer bg-dark text-white py-4">
+    <footer class="site-footer bg-dark text-white py-4" id="contacts">
 
         <div class="container">
 
