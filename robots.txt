@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liya-v1.github.io/velora/sitemap.xml
